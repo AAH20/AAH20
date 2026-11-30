@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T14:13:30Z",
+  "generated_at_utc": "2026-11-30T16:53:52Z",
   "source": "https://api.github.com/users/AAH20/repos",
   "definitions": {
     "public_original": "Public repository owned by AAH20 with fork=false; archived repositories remain included.",
@@ -9,8 +9,8 @@
   },
   "total": 387,
   "pushed_30d": 6,
-  "stars": 142,
-  "forks": 7,
+  "stars": 143,
+  "forks": 8,
   "domains": [
     {
       "name": "Low-latency systems and silicon acceleration",
@@ -76,7 +76,7 @@
       "name": "AI agents: runtime, security, identity, and governance",
       "count": 128,
       "pushed_30d": 0,
-      "stars": 49,
+      "stars": 50,
       "kpis": [
         "Unauthorized action pass rate (%)",
         "False-denial rate (%)"
