@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-03T04:59:26Z",
+  "generated_at_utc": "2026-12-04T05:56:13Z",
   "source": "https://api.github.com/users/AAH20/repos",
   "definitions": {
     "public_original": "Public repository owned by AAH20 with fork=false; archived repositories remain included.",
@@ -9,7 +9,7 @@
   },
   "total": 387,
   "pushed_30d": 5,
-  "stars": 143,
+  "stars": 144,
   "forks": 8,
   "domains": [
     {
@@ -36,7 +36,7 @@
       "name": "GPU, model serving, and AI economics",
       "count": 23,
       "pushed_30d": 0,
-      "stars": 1,
+      "stars": 2,
       "kpis": [
         "p95 first-token latency (ms)",
         "Cost / 1M accepted tokens (USD)"
