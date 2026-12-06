@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T14:20:12Z",
+  "generated_at_utc": "2026-12-06T14:24:03Z",
   "source": "https://api.github.com/users/AAH20/repos",
   "definitions": {
     "public_original": "Public repository owned by AAH20 with fork=false; archived repositories remain included.",
@@ -8,8 +8,8 @@
     "forks": "Sum of current forks_count across public originals."
   },
   "total": 387,
-  "pushed_30d": 4,
-  "stars": 144,
+  "pushed_30d": 3,
+  "stars": 145,
   "forks": 9,
   "domains": [
     {
@@ -85,7 +85,7 @@
     {
       "name": "Data, simulation, and decision systems",
       "count": 28,
-      "pushed_30d": 1,
+      "pushed_30d": 0,
       "stars": 17,
       "kpis": [
         "Data freshness lag p95 (s)",
@@ -96,7 +96,7 @@
       "name": "Other original projects",
       "count": 81,
       "pushed_30d": 2,
-      "stars": 38,
+      "stars": 39,
       "kpis": [
         "Project-specific protocol",
         "Linked source evidence"
