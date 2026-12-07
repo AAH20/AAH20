@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T14:24:03Z",
+  "generated_at_utc": "2026-12-07T16:58:01Z",
   "source": "https://api.github.com/users/AAH20/repos",
   "definitions": {
     "public_original": "Public repository owned by AAH20 with fork=false; archived repositories remain included.",
@@ -9,7 +9,7 @@
   },
   "total": 387,
   "pushed_30d": 3,
-  "stars": 145,
+  "stars": 146,
   "forks": 9,
   "domains": [
     {
@@ -76,7 +76,7 @@
       "name": "AI agents: runtime, security, identity, and governance",
       "count": 128,
       "pushed_30d": 0,
-      "stars": 50,
+      "stars": 51,
       "kpis": [
         "Unauthorized action pass rate (%)",
         "False-denial rate (%)"
