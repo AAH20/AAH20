@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T15:57:31Z",
+  "generated_at_utc": "2026-12-17T11:39:46Z",
   "source": "https://api.github.com/users/AAH20/repos",
   "definitions": {
     "public_original": "Public repository owned by AAH20 with fork=false; archived repositories remain included.",
@@ -9,7 +9,7 @@
   },
   "total": 387,
   "pushed_30d": 4,
-  "stars": 147,
+  "stars": 148,
   "forks": 9,
   "domains": [
     {
@@ -56,7 +56,7 @@
       "name": "Marketing, audiences, and growth",
       "count": 23,
       "pushed_30d": 0,
-      "stars": 4,
+      "stars": 5,
       "kpis": [
         "Incremental contribution / $ spent",
         "Experiment CI width (pp)"
