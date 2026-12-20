@@ -535,6 +535,11 @@
     "fork": false
   },
   {
+    "name": "apex-exec-audit",
+    "public": true,
+    "fork": false
+  },
+  {
     "name": "apex-fintech-markets",
     "public": true,
     "fork": false
