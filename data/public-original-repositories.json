@@ -1485,6 +1485,11 @@
     "fork": false
   },
   {
+    "name": "mql5-bots",
+    "public": true,
+    "fork": false
+  },
+  {
     "name": "multi-cloud-finops-data-quality-platform",
     "public": true,
     "fork": false

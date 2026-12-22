@@ -1,6 +1,6 @@
 # Public original project directory
 
-This directory covers **388 public repositories created under AAH20** in the GitHub inventory refreshed on 2026-12-21. Forks and private repositories are excluded.
+This directory covers **389 public repositories created under AAH20** in the GitHub inventory refreshed on 2026-12-22. Forks and private repositories are excluded.
 
 Browse by the problem you are trying to solve. Repository pages state their own implementation and evidence limits; a listing here is not a production-readiness claim. The category labels are navigation aids, not measured search-volume claims.
 
@@ -354,7 +354,7 @@ Browse by the problem you are trying to solve. Repository pages state their own 
 
 ## Other original projects
 
-**82 repositories.**
+**83 repositories.**
 
 - [AAH20](https://github.com/AAH20/AAH20)
 - [abliteration-benchmarks](https://github.com/AAH20/abliteration-benchmarks)
@@ -421,6 +421,7 @@ Browse by the problem you are trying to solve. Repository pages state their own 
 - [mem-quarantine](https://github.com/AAH20/mem-quarantine)
 - [meta-synthesizer](https://github.com/AAH20/meta-synthesizer)
 - [mica-stablecoin-reserve-auditor](https://github.com/AAH20/mica-stablecoin-reserve-auditor)
+- [mql5-bots](https://github.com/AAH20/mql5-bots)
 - [mutation-sentinel](https://github.com/AAH20/mutation-sentinel)
 - [nacha-return-risk-oracle](https://github.com/AAH20/nacha-return-risk-oracle)
 - [ofac-sanctions-graph-sentinel](https://github.com/AAH20/ofac-sanctions-graph-sentinel)
