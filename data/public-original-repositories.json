@@ -1470,6 +1470,11 @@
     "fork": false
   },
   {
+    "name": "mic-sos-dashboard",
+    "public": true,
+    "fork": false
+  },
+  {
     "name": "mica-stablecoin-reserve-auditor",
     "public": true,
     "fork": false

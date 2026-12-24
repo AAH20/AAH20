@@ -1,6 +1,6 @@
 # Public original project directory
 
-This directory covers **389 public repositories created under AAH20** in the GitHub inventory refreshed on 2026-12-23. Forks and private repositories are excluded.
+This directory covers **390 public repositories created under AAH20** in the GitHub inventory refreshed on 2026-12-24. Forks and private repositories are excluded.
 
 Browse by the problem you are trying to solve. Repository pages state their own implementation and evidence limits; a listing here is not a production-readiness claim. The category labels are navigation aids, not measured search-volume claims.
 
@@ -354,7 +354,7 @@ Browse by the problem you are trying to solve. Repository pages state their own 
 
 ## Other original projects
 
-**83 repositories.**
+**84 repositories.**
 
 - [AAH20](https://github.com/AAH20/AAH20)
 - [abliteration-benchmarks](https://github.com/AAH20/abliteration-benchmarks)
@@ -420,6 +420,7 @@ Browse by the problem you are trying to solve. Repository pages state their own 
 - [intraday-liquidity-orchestrator](https://github.com/AAH20/intraday-liquidity-orchestrator)
 - [mem-quarantine](https://github.com/AAH20/mem-quarantine)
 - [meta-synthesizer](https://github.com/AAH20/meta-synthesizer)
+- [mic-sos-dashboard](https://github.com/AAH20/mic-sos-dashboard)
 - [mica-stablecoin-reserve-auditor](https://github.com/AAH20/mica-stablecoin-reserve-auditor)
 - [mql5-bots](https://github.com/AAH20/mql5-bots)
 - [mutation-sentinel](https://github.com/AAH20/mutation-sentinel)

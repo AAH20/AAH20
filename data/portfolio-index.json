@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-23T12:17:11Z",
+  "generated_at_utc": "2026-12-24T12:25:40Z",
   "schema": "data/portfolio-index.schema.json",
   "source_inventory": {
     "path": "data/public-original-repositories.json",
-    "refreshed_on": "2026-12-23",
+    "refreshed_on": "2026-12-24",
     "selection_rule": "Public repositories owned by AAH20 with fork=false; private repositories and forks excluded."
   },
   "catalog_policy": "A catalog entry is not a maturity, production-readiness, or benchmark claim. Follow evidence_source and validate claims in that repository.",
-  "portfolio_count": 389,
+  "portfolio_count": 390,
   "repositories": [
     {
       "name": "a2z-agent-app-factory",
@@ -2958,6 +2958,16 @@
         "catalog"
       ],
       "evidence_source": "MetaMask-APK-Analysis/README.md",
+      "assessment_boundary": "A catalog entry is not a maturity, production-readiness, or benchmark claim. Inspect the repository README, tests, benchmark protocol, and limitations before making implementation claims."
+    },
+    {
+      "name": "mic-sos-dashboard",
+      "url": "https://github.com/AAH20/mic-sos-dashboard",
+      "pillar": "Other original projects",
+      "portfolio_roles": [
+        "catalog"
+      ],
+      "evidence_source": "mic-sos-dashboard/README.md",
       "assessment_boundary": "A catalog entry is not a maturity, production-readiness, or benchmark claim. Inspect the repository README, tests, benchmark protocol, and limitations before making implementation claims."
     },
     {
