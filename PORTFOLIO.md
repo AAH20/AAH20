@@ -1,6 +1,6 @@
 # Public original project directory
 
-This directory covers **390 public repositories created under AAH20** in the GitHub inventory refreshed on 2026-12-25. Forks and private repositories are excluded.
+This directory covers **391 public repositories created under AAH20** in the GitHub inventory refreshed on 2026-12-26. Forks and private repositories are excluded.
 
 Browse by the problem you are trying to solve. Repository pages state their own implementation and evidence limits; a listing here is not a production-readiness claim. The category labels are navigation aids, not measured search-volume claims.
 
@@ -354,7 +354,7 @@ Browse by the problem you are trying to solve. Repository pages state their own 
 
 ## Other original projects
 
-**84 repositories.**
+**85 repositories.**
 
 - [AAH20](https://github.com/AAH20/AAH20)
 - [abliteration-benchmarks](https://github.com/AAH20/abliteration-benchmarks)
@@ -372,6 +372,7 @@ Browse by the problem you are trying to solve. Repository pages state their own 
 - [apex-fintech-markets](https://github.com/AAH20/apex-fintech-markets)
 - [apex-firmware](https://github.com/AAH20/apex-firmware)
 - [apex-harness](https://github.com/AAH20/apex-harness)
+- [apex-hivemind](https://github.com/AAH20/apex-hivemind)
 - [apex-jarvis](https://github.com/AAH20/apex-jarvis)
 - [apex-kinetix](https://github.com/AAH20/apex-kinetix)
 - [apex-omni-swe](https://github.com/AAH20/apex-omni-swe)

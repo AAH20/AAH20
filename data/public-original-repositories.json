@@ -560,6 +560,11 @@
     "fork": false
   },
   {
+    "name": "apex-hivemind",
+    "public": true,
+    "fork": false
+  },
+  {
     "name": "apex-hypergate",
     "public": true,
     "fork": false

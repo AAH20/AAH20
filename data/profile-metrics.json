@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T12:11:43Z",
+  "generated_at_utc": "2026-12-26T11:39:51Z",
   "source": "https://api.github.com/users/AAH20/repos",
   "definitions": {
     "public_original": "Public repository owned by AAH20 with fork=false; archived repositories remain included.",
@@ -7,9 +7,9 @@
     "stars": "Sum of current stargazers_count across public originals; not unique people or product users.",
     "forks": "Sum of current forks_count across public originals."
   },
-  "total": 390,
+  "total": 391,
   "pushed_30d": 11,
-  "stars": 152,
+  "stars": 153,
   "forks": 10,
   "domains": [
     {
@@ -94,9 +94,9 @@
     },
     {
       "name": "Other original projects",
-      "count": 84,
+      "count": 85,
       "pushed_30d": 7,
-      "stars": 41,
+      "stars": 42,
       "kpis": [
         "Project-specific protocol",
         "Linked source evidence"
