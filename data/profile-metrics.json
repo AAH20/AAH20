@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T12:48:55Z",
+  "generated_at_utc": "2026-12-31T13:04:38Z",
   "source": "https://api.github.com/users/AAH20/repos",
   "definitions": {
     "public_original": "Public repository owned by AAH20 with fork=false; archived repositories remain included.",
@@ -7,15 +7,15 @@
     "stars": "Sum of current stargazers_count across public originals; not unique people or product users.",
     "forks": "Sum of current forks_count across public originals."
   },
-  "total": 391,
-  "pushed_30d": 12,
-  "stars": 153,
+  "total": 392,
+  "pushed_30d": 14,
+  "stars": 154,
   "forks": 10,
   "domains": [
     {
       "name": "Low-latency systems and silicon acceleration",
       "count": 5,
-      "pushed_30d": 0,
+      "pushed_30d": 1,
       "stars": 5,
       "kpis": [
         "Boundary-defined latency (ns)",
@@ -94,9 +94,9 @@
     },
     {
       "name": "Other original projects",
-      "count": 85,
-      "pushed_30d": 7,
-      "stars": 42,
+      "count": 86,
+      "pushed_30d": 8,
+      "stars": 43,
       "kpis": [
         "Project-specific protocol",
         "Linked source evidence"

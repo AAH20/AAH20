@@ -745,6 +745,11 @@
     "fork": false
   },
   {
+    "name": "ApexAMM",
+    "public": true,
+    "fork": false
+  },
+  {
     "name": "ApexGraphSwarm",
     "public": true,
     "fork": false

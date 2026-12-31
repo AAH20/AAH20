@@ -1,6 +1,6 @@
 # Public original project directory
 
-This directory covers **391 public repositories created under AAH20** in the GitHub inventory refreshed on 2026-12-30. Forks and private repositories are excluded.
+This directory covers **392 public repositories created under AAH20** in the GitHub inventory refreshed on 2026-12-31. Forks and private repositories are excluded.
 
 Browse by the problem you are trying to solve. Repository pages state their own implementation and evidence limits; a listing here is not a production-readiness claim. The category labels are navigation aids, not measured search-volume claims.
 
@@ -354,7 +354,7 @@ Browse by the problem you are trying to solve. Repository pages state their own 
 
 ## Other original projects
 
-**85 repositories.**
+**86 repositories.**
 
 - [AAH20](https://github.com/AAH20/AAH20)
 - [abliteration-benchmarks](https://github.com/AAH20/abliteration-benchmarks)
@@ -391,6 +391,7 @@ Browse by the problem you are trying to solve. Repository pages state their own 
 - [Apex_ISR](https://github.com/AAH20/Apex_ISR)
 - [Apex_Omega](https://github.com/AAH20/Apex_Omega)
 - [Apex_Orbital_Sentinel](https://github.com/AAH20/Apex_Orbital_Sentinel)
+- [ApexAMM](https://github.com/AAH20/ApexAMM)
 - [api-beacon-radar](https://github.com/AAH20/api-beacon-radar)
 - [app-fraud-sentinel](https://github.com/AAH20/app-fraud-sentinel)
 - [ast-cadence](https://github.com/AAH20/ast-cadence)
