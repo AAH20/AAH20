@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T13:04:38Z",
+  "generated_at_utc": "2027-01-01T13:38:36Z",
   "source": "https://api.github.com/users/AAH20/repos",
   "definitions": {
     "public_original": "Public repository owned by AAH20 with fork=false; archived repositories remain included.",
@@ -7,9 +7,9 @@
     "stars": "Sum of current stargazers_count across public originals; not unique people or product users.",
     "forks": "Sum of current forks_count across public originals."
   },
-  "total": 392,
-  "pushed_30d": 14,
-  "stars": 154,
+  "total": 394,
+  "pushed_30d": 18,
+  "stars": 156,
   "forks": 10,
   "domains": [
     {
@@ -45,7 +45,7 @@
     {
       "name": "Cloud, platform engineering, and reliability",
       "count": 62,
-      "pushed_30d": 1,
+      "pushed_30d": 2,
       "stars": 20,
       "kpis": [
         "Unsafe-change escape rate (%)",
@@ -86,7 +86,7 @@
       "name": "Data, simulation, and decision systems",
       "count": 28,
       "pushed_30d": 1,
-      "stars": 19,
+      "stars": 20,
       "kpis": [
         "Data freshness lag p95 (s)",
         "Decision regret vs baseline (%)"
@@ -94,9 +94,9 @@
     },
     {
       "name": "Other original projects",
-      "count": 86,
-      "pushed_30d": 8,
-      "stars": 43,
+      "count": 88,
+      "pushed_30d": 11,
+      "stars": 44,
       "kpis": [
         "Project-specific protocol",
         "Linked source evidence"

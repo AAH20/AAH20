@@ -755,6 +755,16 @@
     "fork": false
   },
   {
+    "name": "ApexHedge",
+    "public": true,
+    "fork": false
+  },
+  {
+    "name": "ApexPreTrade",
+    "public": true,
+    "fork": false
+  },
+  {
     "name": "api-beacon-radar",
     "public": true,
     "fork": false
